@@ -24,7 +24,7 @@ ${\color{#f54f4c}{⋆.࿔}}
 \hspace{10px}
 {\color{#f54f4c}{I'm}}
 \hspace{10px}
-{\color{#f54f4c}{Sidney!!}}
+{\color{#f54f4c}{Zuka!!}}
 \hspace{10px}
 {\color{#f54f4c}{٠࣪⭑}}$
 
